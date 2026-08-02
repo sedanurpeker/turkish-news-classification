@@ -1,80 +1,92 @@
-# Makine Öğrenmesi ile Metin Sınıflandırma
+# 📰 Text Classification with Machine Learning
 
-Bu proje, **BBC Full Text Document Classification** veri setini kullanarak haber metinlerini otomatik olarak kategorilere ayırmayı amaçlamaktadır.  
-Metinler üzerinde **veri temizleme**, **tokenizasyon** ve **TF-IDF özellik çıkarımı** uygulanmış; ardından dört farklı makine öğrenmesi algoritması ile sınıflandırma yapılmıştır.
+[![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Scikit-learn](https://img.shields.io/badge/Scikit--learn-ML-F7931E?logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
+[![Pandas](https://img.shields.io/badge/Pandas-Data_Processing-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
----
+A machine learning project that automatically classifies news articles into categories using the **BBC Full Text Document Classification** dataset.
+Text data is cleaned, tokenized, and transformed into features via TF-IDF, then classified using four different machine learning algorithms.
 
-## Proje Amacı
-- İngilizce kısa haber metinlerini **Spor**, **Ekonomi**, **Magazin/Eğlence**, **Gündem/Siyaset**, **Teknoloji** kategorilerine otomatik olarak ayırmak.
-- Farklı algoritmaların performansını karşılaştırmak.
-- Yüksek doğruluk sağlayan ölçeklenebilir bir metin sınıflandırma sistemi geliştirmek.
+## 📑 Table of Contents
 
----
+- [Purpose](#-purpose)
+- [Dataset](#-dataset)
+- [Methodology](#-methodology)
+- [Results](#-results)
+- [Getting Started](#-getting-started)
+- [References](#-references)
+- [Author](#-author)
 
-## Kullanılan Veri Seti
-- **Kaynak:** [BBC Full Text Document Classification – Kaggle](https://www.kaggle.com/datasets/shivamkushwaha/bbc-full-text-document-classification)
-- **Toplam Veri:** 2225 kısa haber metni
-- **Kategoriler:**
-  - Business (Ekonomi)
-  - Entertainment (Magazin / Eğlence)
-  - Politics (Gündem / Siyaset)
-  - Sport (Spor)
-  - Tech (Teknoloji)
-- **Avantajlar:**
-  - Kısa ve tek konulu haberler → Net sınıflandırma
-  - 5 farklı sınıf ile çok sınıflı karşılaştırma imkanı
-  - İngilizce dil desteği ile NLP kütüphaneleriyle uyumlu
+## 🎯 Purpose
 
----
+- Automatically classify short English news articles into categories: Sport, Business, Entertainment, Politics, and Tech
+- Compare the performance of different classification algorithms
+- Build a scalable text classification system with high accuracy
 
-##  Kullanılan Yöntemler
-### 1. Veri Ön İşleme
-- Küçük harfe dönüştürme
-- Noktalama işaretleri ve sayıları kaldırma
-- Stopword temizliği
-- Boşluk ve satır karakterlerini temizleme
+## 📊 Dataset
 
-### 2. Özellik Çıkarımı
-- TF-IDF (Term Frequency – Inverse Document Frequency)
-- Metinleri sayısal vektörlere dönüştürerek modele uygun hale getirme
+- **Source:** [BBC Full Text Document Classification – Kaggle](https://www.kaggle.com/)
+- **Total samples:** 2,225 short news articles
+- **Categories:** Business, Entertainment, Politics, Sport, Tech
 
-### 3. Kullanılan Algoritmalar
-- **Multinomial Naive Bayes (MNB)**
-- **Logistic Regression (LR)**
-- **Support Vector Machine (SVM)**
-- **Random Forest (RF)**
+**Why this dataset works well:**
+- Short, single-topic articles → cleaner classification signal
+- 5 distinct classes enable a meaningful multi-class comparison
+- English-language text, compatible with standard NLP libraries
 
----
+## 🧪 Methodology
 
-## Performans Sonuçları
-| Model                     | Doğruluk (%) |
-|---------------------------|--------------|
-| Support Vector Machine    | **97.30**    |
-| Logistic Regression       | 96.63        |
-| Random Forest             | 96.40        |
-| Multinomial Naive Bayes   | 96.18        |
+### 1. Data Preprocessing
+- Lowercasing
+- Removing punctuation and numbers
+- Stopword removal
+- Cleaning whitespace and line characters
 
-**SVM**, en yüksek doğruluk oranını elde etmiştir. Logistic Regression da dengeli performansı ile öne çıkmıştır.
+### 2. Feature Extraction
+- **TF-IDF** (Term Frequency – Inverse Document Frequency)
+- Converts text into numerical vectors suitable for model input
 
----
+### 3. Algorithms Used
+- Multinomial Naive Bayes (MNB)
+- Logistic Regression (LR)
+- Support Vector Machine (SVM)
+- Random Forest (RF)
 
-## Kurulum
-1. Gerekli kütüphaneleri yükleyin:
-  ```bash
-  pip install pandas numpy scikit-learn
-  ```
-2. Veri setini indirin ve proje klasörüne ekleyin.
-3. Modeli çalıştırın:
-  ```bash
-  python main.py
-  ```
-## Kaynakça
+## 📈 Results
+
+| Model | Accuracy (%) |
+|---|---|
+| **Support Vector Machine** | **97.30** |
+| Logistic Regression | 96.63 |
+| Random Forest | 96.40 |
+| Multinomial Naive Bayes | 96.18 |
+
+SVM achieved the highest accuracy, while Logistic Regression stood out for its well-balanced performance.
+
+## 🚀 Getting Started
+
+1. Install the required libraries:
+
+```bash
+pip install pandas numpy scikit-learn
+```
+
+2. Download the dataset and place it in the project folder.
+
+3. Run the model:
+
+```bash
+python main.py
+```
+
+## 📚 References
+
 - BBC Full Text Document Classification Dataset – Kaggle
-- Géron, A. – Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow
-- Jurafsky, D., Martin, J. H. – Speech and Language Processing
+- Géron, A. — *Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow*
+- Jurafsky, D., Martin, J. H. — *Speech and Language Processing*
 
-## Geliştirici
-**Sedanur PEKER**
+## 👤 Author
 
-**İletişim:** sedanurpeker05@gmail.com
+**Sedanur Peker**
+📧 sedanurpeker05@gmail.com
