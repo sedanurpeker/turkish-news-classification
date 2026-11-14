@@ -89,4 +89,4 @@ python main.py
 ##  Author
 
 **Sedanur Peker**
-📧 sedanurpeker05@gmail.com
+ sedanurpeker05@gmail.com
