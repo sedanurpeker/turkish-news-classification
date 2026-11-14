@@ -1,4 +1,4 @@
-# 📰 Text Classification with Machine Learning
+#  Text Classification with Machine Learning
 
 [![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Scikit-learn](https://img.shields.io/badge/Scikit--learn-ML-F7931E?logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
@@ -8,7 +8,7 @@
 A machine learning project that automatically classifies news articles into categories using the **BBC Full Text Document Classification** dataset.
 Text data is cleaned, tokenized, and transformed into features via TF-IDF, then classified using four different machine learning algorithms.
 
-## 📑 Table of Contents
+##  Table of Contents
 
 - [Purpose](#-purpose)
 - [Dataset](#-dataset)
@@ -18,13 +18,13 @@ Text data is cleaned, tokenized, and transformed into features via TF-IDF, then 
 - [References](#-references)
 - [Author](#-author)
 
-## 🎯 Purpose
+##  Purpose
 
 - Automatically classify short English news articles into categories: Sport, Business, Entertainment, Politics, and Tech
 - Compare the performance of different classification algorithms
 - Build a scalable text classification system with high accuracy
 
-## 📊 Dataset
+##  Dataset
 
 - **Source:** [BBC Full Text Document Classification – Kaggle](https://www.kaggle.com/)
 - **Total samples:** 2,225 short news articles
@@ -35,7 +35,7 @@ Text data is cleaned, tokenized, and transformed into features via TF-IDF, then 
 - 5 distinct classes enable a meaningful multi-class comparison
 - English-language text, compatible with standard NLP libraries
 
-## 🧪 Methodology
+##  Methodology
 
 ### 1. Data Preprocessing
 - Lowercasing
@@ -53,7 +53,7 @@ Text data is cleaned, tokenized, and transformed into features via TF-IDF, then 
 - Support Vector Machine (SVM)
 - Random Forest (RF)
 
-## 📈 Results
+##  Results
 
 | Model | Accuracy (%) |
 |---|---|
@@ -64,7 +64,7 @@ Text data is cleaned, tokenized, and transformed into features via TF-IDF, then 
 
 SVM achieved the highest accuracy, while Logistic Regression stood out for its well-balanced performance.
 
-## 🚀 Getting Started
+##  Getting Started
 
 1. Install the required libraries:
 
@@ -80,13 +80,13 @@ pip install pandas numpy scikit-learn
 python main.py
 ```
 
-## 📚 References
+##  References
 
 - BBC Full Text Document Classification Dataset – Kaggle
 - Géron, A. — *Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow*
 - Jurafsky, D., Martin, J. H. — *Speech and Language Processing*
 
-## 👤 Author
+##  Author
 
 **Sedanur Peker**
 📧 sedanurpeker05@gmail.com
