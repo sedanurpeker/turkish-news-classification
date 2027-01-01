@@ -1,0 +1,13 @@
+ekonomi,kultursanat,saglik,siyaset,spor,teknoloji,source,category
+100,1,3,3,1,2,TTC-3600 test,ekonomi
+0,95,0,1,2,1,TTC-3600 test,kultursanat
+4,0,99,0,0,3,TTC-3600 test,saglik
+3,0,1,103,1,2,TTC-3600 test,siyaset
+0,0,1,0,107,0,TTC-3600 test,spor
+5,2,4,0,0,97,TTC-3600 test,teknoloji
+455,12,13,20,7,36,TTC-4900,ekonomi
+4,199,0,6,1,3,TTC-4900,kultursanat
+11,2,326,2,0,4,TTC-4900,saglik
+24,15,10,456,1,8,TTC-4900,siyaset
+4,7,2,8,537,4,TTC-4900,spor
+17,8,8,2,1,359,TTC-4900,teknoloji

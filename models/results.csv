@@ -1,0 +1,6 @@
+model,features,cv_accuracy,accuracy,other_source_accuracy
+Logistic Regression,17292,0.9367,0.9376,0.9067
+Linear SVM,17292,0.9410,0.9392,0.9098
+"Logistic Regression, whole words",33973,0.9383,0.9314,0.9086
+Naive Bayes,17292,0.9324,0.9204,0.9090
+Random Forest,17292,0.9027,0.9048,0.8721
