@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haber Masası</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Haber Masası</h1>
+      <p>Türkçe haberleri altı kategoriye ayırır. Modelin emin olmadığı haberleri kontrol için ayrı tutar.</p>
+    </div>
+    <button id="mode" type="button">Koyu görünüm</button>
+  </header>
+
+  <form id="form">
+    <label for="input">Haber ekle</label>
+    <textarea id="input" rows="4" placeholder="Haberin metnini buraya yapıştırın."></textarea>
+    <div class="buttons">
+      <button class="primary" type="submit">Masaya ekle</button>
+      <button id="examples" type="button">Örnek haberler</button>
+      <button id="clear" type="button">Masayı temizle</button>
+      <span class="note">Birden fazla haber için aralarına --- yazılı bir satır koyun.</span>
+    </div>
+    <p id="status" role="status"></p>
+  </form>
+
+  <!-- app.js fills the desk: one area for each category -->
+  <main id="desk"></main>
+
+  <footer>
+    <button id="download" type="button" disabled>Sonuçları indir (CSV)</button>
+    <span class="note">
+      Model test haberlerinde %93,8 doğru. Haberler kaydedilmez.
+      <a href="https://github.com/sedanurpeker/turkish-news-classification">Kaynak kod</a>
+    </span>
+  </footer>
+
+  <dialog id="details" aria-labelledby="details-title">
+    <button id="close" type="button">Kapat</button>
+    <h2 id="details-title"></h2>
+    <p id="details-note" class="note"></p>
+    <p id="details-text" class="article"></p>
+    <p class="note" id="legend">
+      <mark class="for">Yeşil</mark> kelimeler kararı destekler, <mark class="against">turuncu</mark> kelimeler karşıdır.
+      Koyu renk daha güçlü etki demektir.
+    </p>
+    <div id="probabilities"></div>
+    <label>Kategoriyi değiştir
+      <select id="category"></select>
+    </label>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
